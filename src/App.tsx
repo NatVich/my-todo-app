@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import { Trash2 } from 'lucide-react';
 
 interface Todo {
   id: number;
@@ -120,9 +119,9 @@ export default function TodoApp() {
                 </span>
                 <button
                   onClick={() => deleteTodo(todo.id)}
-                  className="p-2 text-red-400 hover:text-red-600 hover:bg-red-50 rounded-lg transition-colors"
+                  className="px-3 py-1 text-sm bg-red-100 text-red-600 hover:bg-red-200 rounded-lg transition-colors"
                 >
-                  <Trash2 size={18} />
+                  Delete
                 </button>
               </li>
             ))
